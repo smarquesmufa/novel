@@ -13,7 +13,7 @@ HUMR_VCC_v1.1.0
 * FBX Exporter Version 4.2.0 / FBX Exporter Version 4.2.1
 * VRChat 2025.1.1
 
-### 導入の手順(Recorder)
+# barnaclee
 
 VCCのVRCSDK3-WorldをAddしたのちに、RecorderのunitypackageをImportしてください。
 Assets\HUMR\Prefabs\Recorder.prefabをワールドSceneのHierarchyに設置してください。
